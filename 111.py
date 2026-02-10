@@ -1,0 +1,40 @@
+from turtle import *
+speed(1)
+def trapezoid(x, y, a):
+    up()
+    setposition(x, y)
+    down()
+    fillcolor('purple')
+    begin_fill()
+    forward(a)
+    left(120)
+    forward(a / 2)
+    left(60)
+    forward(a / 2)
+    left(60)
+    forward(a / 2)
+    left(60)
+    end_fill()
+    up()
+    home()
+
+def rhombus(x, y, a):
+    up()
+    setposition(x, y)
+    down()
+    fillcolor('cyan')
+    begin_fill()
+    right(60)
+    for _ in range(2):
+        forward(a)
+        left(120)
+        forward(a)
+        left(60)
+    up()
+    end_fill()
+
+hideturtle()
+trapezoid(-150, 0, 200)
+rhombus(100, 0, 100)
+
+done()
