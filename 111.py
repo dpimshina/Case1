@@ -30,8 +30,9 @@ def rhombus(x, y, a):
         left(120)
         forward(a)
         left(60)
-    up()
     end_fill()
+    up()
+    home()
 
 hideturtle()
 trapezoid(-150, 0, 200)
